@@ -16,5 +16,11 @@
     "w": 24,
     "h": 24,
     "title": "Containers"
+  },
+  {
+    "data": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBvdmVyZmxvdz0idmlzaWJsZSI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPjxwYXRoIGQ9Ik01IDMuNUwxOSAzLjVMMjAuNSA1TDIwLjUgOUwxOSAxMC41TDUgMTAuNUwzLjUgOUwzLjUgNUw1IDMuNVoiLz48cGF0aCBkPSJNNSAxMy41TDE5IDEzLjVMMjAuNSAxNUwyMC41IDE5TDE5IDIwLjVMNSAyMC41TDMuNSAxOUwzLjUgMTVMNSAxMy41WiIvPjxwYXRoIGQ9Ik03IDdMOCA3Ii8+PHBhdGggZD0iTTcgMTdMOCAxNyIvPjwvZz48L3N2Zz4=",
+    "w": 24,
+    "h": 24,
+    "title": "Serveur"
   }
 ]</mxlibrary>
